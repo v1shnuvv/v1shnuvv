@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Vishnu</h1>
+<h3 align="center">Data Engineer | AWS | PySpark | Distributed Systems</h3>
 
-<!--
-**v1shnuvv/v1shnuvv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔹 Strong expertise in AWS & distributed processing  
+- 🔹 Hands-on with Kafka, PySpark, and Postgres  
+- 🔹 Contributor to legacy → serverless AWS migration  
+
+---
+
+### Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,aws,docker,postgres,mysql,git" />
+</p>
+
+---
+
+### What I Focus On
+
+- Designing scalable ETL pipelines  
+- Cloud-based data architecture  
+- Performance optimization  
+- Real-time event streaming systems  
+
+---
